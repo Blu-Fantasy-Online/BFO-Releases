@@ -1,2 +1,3 @@
-# BFO-Social-Releases
-Public release downloads for BFO Social
+# BFO Releases
+
+Public release downloads for the Blu Fantasy Online App.
